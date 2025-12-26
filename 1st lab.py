@@ -134,9 +134,10 @@ print(c)
 
 # # To convert string into integer
 
-# In[10]:
+# In[16]:
 
 
+# Sum of 2 numbers
 a = int(input("a:"))
 b = int(input("b:"))
 c = a + b
@@ -155,6 +156,31 @@ print("Sum of a and b is:",c)
 
 
 # # Exp-1.( Installation , Data types , Compute distance between two points, sum of two numbers)
+
+# ### Compute distance between two points
+
+# In[14]:
+
+
+x1 = int(input("Enter the value of x1:"))
+x2 = int(input("Enter the value of x2:"))
+y1 = int(input("Enter the value of y1:"))
+y2 = int(input("Enter the value of y2:"))
+distance = ((x2-x1)**2 + (y2-y1)**2 ) ** 0.5
+print(distance)
+
+
+# In[15]:
+
+
+import math
+x1 = int(input("Enter the value of x1:"))
+x2 = int(input("Enter the value of x2:"))
+y1 = int(input("Enter the value of y1:"))
+y2 = int(input("Enter the value of y2:"))
+distance = math.sqrt((x2-x1)**2 + (y2-y1)**2)
+print(distance)
+
 
 # In[ ]:
 
